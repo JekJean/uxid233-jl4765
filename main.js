@@ -231,7 +231,6 @@ function play_text(sign) {
     console.log(sign.text);
 }
 
-/*jdbknfkwjernf 8?
 /* 
 function all_signs() {
     for (const Birthdate of zodiac_signs) {
