@@ -44,7 +44,7 @@ const zodiac_signs = [
         end_day: 19,
 
         sound: capricorn_sound,
-        image: 'Capricorn Image',
+        image: 'painting/jan.webp',
         text: 'Capricorn Text'
     },
     {
@@ -55,7 +55,7 @@ const zodiac_signs = [
         end_day: 18,
 
         sound: aquarius_sound,
-        image: 'Aquarius Image',
+        image: 'painting/feb.webp',
         text: 'Aquarius Text'
     },
     {
@@ -66,7 +66,7 @@ const zodiac_signs = [
         end_day: 20,
 
         sound: pisces_sound,
-        image: 'Pisces Image',
+        image: 'painting/mar.webp',
         text: 'Pisces Text'
     },
     {
@@ -77,7 +77,7 @@ const zodiac_signs = [
         end_day: 19,
 
         sound: aries_sound,
-        image: 'Aries Image',
+        image: 'painting/apr.webp',
         text: 'Aries Text'
     },
     {
@@ -88,7 +88,7 @@ const zodiac_signs = [
         end_day: 20,
 
         sound: taurus_sound,
-        image: 'Taurus Image',
+        image: 'painting/may.webp',
         text: 'Taurus Text'
     },
     {
@@ -99,7 +99,7 @@ const zodiac_signs = [
         end_day: 20,
 
         sound: gemini_sound,
-        image: 'Gemini Image',
+        image: 'painting/jun.webp',
         text: 'Gemini Text'
     },
     {
@@ -110,7 +110,7 @@ const zodiac_signs = [
         end_day: 22,
 
         sound: cancer_sound,
-        image: 'Gemini Image',
+        image: 'painting/jul.webp',
         text: 'Gemini Text'
     },
     {
@@ -121,7 +121,7 @@ const zodiac_signs = [
         end_day: 22,
 
         sound: leo_sound,
-        image: 'Leo Image',
+        image: 'painting/aug.webp',
         text: 'Leo Text'
     },
     {
@@ -132,7 +132,7 @@ const zodiac_signs = [
         end_day: 22,
 
         sound: virgo_sound,
-        image: 'Virgo Image',
+        image: 'painting/sep.webp',
         text: 'Virgo Text'
     },
     {
@@ -143,7 +143,7 @@ const zodiac_signs = [
         end_day: 22,
 
         sound: libra_sound,
-        image: 'Libra Image',
+        image: 'painting/oct.webp',
         text: 'Libra Text'
     },
     {
@@ -154,7 +154,7 @@ const zodiac_signs = [
         end_day: 21,
 
         sound: scorpio_sound,
-        image: 'Scorpio Image',
+        image: 'painting/nov.webp',
         text: 'Scorpio Text'
     },
     {
@@ -165,7 +165,7 @@ const zodiac_signs = [
         end_day: 21,
 
         sound: sagittarius_sound,
-        image: 'Sagittarius Image',
+        image: 'painting/dec.webp',
         text: 'Sagittarius Text'
     },
     
