@@ -39,7 +39,7 @@ function stop_sounds() {
 
 const zodiac_signs = [
     {
-        name: 'Capricorn',
+        name: 'The Fallen Angel',
         start_month: 12,
         start_day: 22,
         end_month: 1,
@@ -50,7 +50,7 @@ const zodiac_signs = [
         text: 'You are always aiming for something bigger and rarely settle for less. You like having a plan, setting goals, and seeing things through. Remember to enjoy where you are instead of always focusing on whats next.'
     },
     {
-        name: 'Aquarius',
+        name: 'The Swing',
         start_month: 1,
         start_day: 20,
         end_month: 2,
@@ -61,7 +61,7 @@ const zodiac_signs = [
         text: 'Youre a hopeless romantic with an appreciation for the little things. You love a good love story, meaningful gestures, and perhaps a little bit of drama. Dont let your expectations get in the way of enjoying whats right in front of you.'
     },
     {
-        name: 'Pisces',
+        name: 'The Dance of Life',
         start_month: 2,
         start_day: 19,
         end_month: 3,
@@ -72,7 +72,7 @@ const zodiac_signs = [
         text: 'Youre always looking for something new to keep you entertained. You get bored easily, have a million thoughts running through your head, and rarely sit still for long. Its okay to slow down. Not everything needs to happen all at once.'
     },
     {
-        name: 'Aries',
+        name: 'Untitled (Dance)',
         start_month: 3,
         start_day: 21,
         end_month: 4,
@@ -83,7 +83,7 @@ const zodiac_signs = [
         text: 'You know how to have a good time and dont take yourself too seriously. Youre spontaneous, lighthearted, and probably the reason your group chat never goes quiet. Keep your sense of humor, but remember when its time to be serious.'
     },
     {
-        name: 'Taurus',
+        name: 'The Birth of Venus',
         start_month: 4,
         start_day: 20,
         end_month: 5,
@@ -94,7 +94,7 @@ const zodiac_signs = [
         text: 'Youre confident, outspoken, and not afraid to stand out. You know what you want and arent particularly interested in following everyone elses lead. Confidence is great, but theres always something to learn from other perspectives.'
     },
     {
-        name: 'Gemini',
+        name: 'The Sleeping Gypsy',
         start_month: 5,
         start_day: 21,
         end_month: 6,
@@ -105,7 +105,7 @@ const zodiac_signs = [
         text: 'Youre pretty unbothered and dont let every little thing get to you. While everyone else is losing their minds, youre probably wondering what the problem is. A little urgency never hurt anyone. Sometimes its good to get moving.'
     },
     {
-        name: 'Cancer',
+        name: 'The Cyclops',
         start_month: 6,
         start_day: 21,
         end_month: 7,
@@ -116,7 +116,7 @@ const zodiac_signs = [
         text: 'Your imagination rarely takes a day off. Youre full of ideas, see things a little differently, and tend to find inspiration in the most unexpected places. Dont let your ideas stay ideas. Pick one and see where it takes you.'
     },
     {
-        name: 'Leo',
+        name: 'The Good Samaritan',
         start_month: 7,
         start_day: 23,
         end_month: 8,
@@ -127,7 +127,7 @@ const zodiac_signs = [
         text: 'You have a soft spot for people and tend to put others before yourself. Youre thoughtful, understanding, and usually the person friends turn to when they need someone. Dont forget to give yourself the same care you give everyone else.'
     },
     {
-        name: 'Virgo',
+        name: 'El Jaleo',
         start_month: 8,
         start_day: 23,
         end_month: 9,
@@ -138,7 +138,7 @@ const zodiac_signs = [
         text: 'You have a way of making yourself noticed without necessarily trying. Youre sociable, expressive, and seem to get along with just about anyone. You dont always have to be the one entertaining everyone. Let others take the spotlight sometimes.'
     },
     {
-        name: 'Libra',
+        name: 'The Garden of Earthly Delights',
         start_month: 9,
         start_day: 23,
         end_month: 10,
@@ -149,7 +149,7 @@ const zodiac_signs = [
         text: 'Youre a little unconventional and see the world through your own lens. You enjoy the strange, the silly, and anything that makes everyday life a little more interesting. Keep your imagination alive, but dont lose sight of reality along the way.'
     },
     {
-        name: 'Scorpio',
+        name: 'L.H.O.O.Q.',
         start_month: 10,
         start_day: 23,
         end_month: 11,
@@ -160,7 +160,7 @@ const zodiac_signs = [
         text: 'Youre not exactly an open book. You keep a little to yourself, enjoy observing others, and have a knack for keeping people guessing. Let people in once in a while. Not everyone needs to solve a mystery to get to know you.'
     },
     {
-        name: 'Sagittarius',
+        name: 'The Joy of Life',
         start_month: 11,
         start_day: 22,
         end_month: 12,
@@ -173,7 +173,7 @@ const zodiac_signs = [
     
 ];
 const invalid_birthday = {
-    name: 'Laughing Fool (c. 1500)',
+    name: 'Laughing Fool',
     sound: fool_sound,
     image: 'painting/thi.webp',
     text: 'A grinning fool, eccentric and mischievous. You keep things interesting, but maybe think twice before making your next questionable decision.'
