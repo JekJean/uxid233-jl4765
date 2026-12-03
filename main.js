@@ -176,6 +176,7 @@ const month_input = document.querySelector("#month");
 const day_input = document.querySelector("#day");
 const submit_form = document.querySelector("#submit_form");
 const art_display = document.querySelector("#art_display");
+const sign_buttons = document.querySelector("#sign_buttons");
 
 /* Turn month_input & day_input into value (event handler) */
 function user_birthday(event) {
@@ -184,8 +185,10 @@ function user_birthday(event) {
     const day = Number(day_input.value);
     const painting = compare_birthday(month, day);
 
-    console.log(painting);
+    /* Erase Previous Content*/
+    art_display.textContent = '';
 
+/* Turn Results into elements */
     const result = document.createElement('h1');
     result.textContent = painting.name;
     art_display.appendChild(result);
@@ -194,6 +197,10 @@ function user_birthday(event) {
     img.src = painting.image;
     img.alt = painting.name;
     art_display.appendChild(img);
+
+    const description = document.createElement('p');
+    description.textContent = painting.text;
+    art_display.appendChild(description);
 
     stop_sounds();
     painting.sound.play();
@@ -214,16 +221,23 @@ function compare_birthday(month, day) {
     }
 }
 
+/* All About Buttons */
 for (const sign of zodiac_signs) {
     const button = document.createElement('button');
     button.textContent = sign.name;
 
     button.addEventListener('click', function() {
+        art_display.textContent = '';
+
         stop_sounds();
         sign.sound.play();
+
+        const description = document.createElement('p');
+        description.textContent = sign.text;
+        art_display.appendChild(description);
     });
 
-    art_display.appendChild(button);
+    sign_buttons.appendChild(button);
 }
 
 /* Painting Interaction Function */
