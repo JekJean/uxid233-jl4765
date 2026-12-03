@@ -14,8 +14,8 @@
                 <form id="submit_form">
                 <!-- Month Input -->
                     <label for="month">Month:</label>
-                        <select id="month">
-                            <option value="" disabled selected></option>
+                        <select id="month" required>
+                            <option value="" disabled selected>Month</option>
                             <option value="1">January</option>
                             <option value="2">February</option>
                             <option value="3">March</option>
@@ -31,7 +31,7 @@
                         </select>
                     <!-- Day Input -->
                     <label for="day">Day:</label>
-                    <input type="number" id="day" min="1" max="31" required>
+                    <input type="number" id="day" min="1" max="31" placeholder="Day" required>
                     <!-- Submit Button -->
                     <button type="submit">Submit</button>
                 </form>
