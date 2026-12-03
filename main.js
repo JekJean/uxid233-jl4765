@@ -257,6 +257,11 @@ for (const sign of zodiac_signs) {
         stop_sounds();
         sign.sound.play();
 
+        const img = document.createElement('img');
+            img.src = sign.image;
+            img.alt = sign.name;
+            art_display.appendChild(img);
+
         const description = document.createElement('p');
         description.textContent = sign.text;
         art_display.appendChild(description);
