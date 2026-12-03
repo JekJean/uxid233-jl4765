@@ -170,6 +170,12 @@ const zodiac_signs = [
     },
     
 ];
+const invalid_birthday = {
+    name: 'Laughing Fool (c. 1500)',
+    image: 'painting/thi.webp',
+    text: 'A grinning fool, eccentric and mischievous. You keep things interesting, but maybe think twice before making your next questionable decision.'
+};
+
 
 /* HTML --> JS */
 const month_input = document.querySelector("#month");
