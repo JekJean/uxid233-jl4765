@@ -11,6 +11,7 @@ const virgo_sound = new Audio('sound/zodiac-sound-9.mp3');
 const libra_sound = new Audio('sound/zodiac-sound-10.mp3');
 const scorpio_sound = new Audio('sound/zodiac-sound-11.mp3');
 const sagittarius_sound = new Audio('sound/zodiac-sound-12.mp3');
+const fool_sound = new Audio('sound/zodiac-sound-13.mp3');
 
 const all_sounds = [
     capricorn_sound,
@@ -25,6 +26,7 @@ const all_sounds = [
     libra_sound,
     scorpio_sound,
     sagittarius_sound,
+    fool_sound,
 ]
 
 /* Stop Sounds Function */
@@ -172,6 +174,7 @@ const zodiac_signs = [
 ];
 const invalid_birthday = {
     name: 'Laughing Fool (c. 1500)',
+    sound: fool_sound,
     image: 'painting/thi.webp',
     text: 'A grinning fool, eccentric and mischievous. You keep things interesting, but maybe think twice before making your next questionable decision.'
 };
