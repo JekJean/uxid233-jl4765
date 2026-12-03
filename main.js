@@ -61,7 +61,7 @@ const zodiac_signs = [
         text: 'Youre a hopeless romantic with an appreciation for the little things. You love a good love story, meaningful gestures, and perhaps a little bit of drama. Dont let your expectations get in the way of enjoying whats right in front of you.'
     },
     {
-        name: 'The Dance of Life',
+        name: 'Self-Portrait with Head Bowed',
         start_month: 2,
         start_day: 19,
         end_month: 3,
@@ -156,7 +156,7 @@ const zodiac_signs = [
         end_day: 21,
 
         sound: scorpio_sound,
-        image: 'painting/nov.webp',
+        image: 'painting/nov.jpg',
         text: 'Youre not exactly an open book. You keep a little to yourself, enjoy observing others, and have a knack for keeping people guessing. Let people in once in a while. Not everyone needs to solve a mystery to get to know you.'
     },
     {
