@@ -186,6 +186,7 @@ const day_input = document.querySelector("#day");
 const submit_form = document.querySelector("#submit_form");
 const art_display = document.querySelector("#art_display");
 const sign_buttons = document.querySelector("#sign_buttons");
+const art_description = document.querySelector("#art_description");
 
 /* Turn month_input & day_input into value (event handler) */
 function user_birthday(event) {
@@ -202,9 +203,10 @@ function user_birthday(event) {
 
     /* Erase Previous Content*/
     art_display.textContent = '';
+    art_description.textContent = '';
 
 /* Turn Results into elements */
-    const result = document.createElement('h1');
+    const result = document.createElement('h2');
     result.textContent = painting.name;
     art_display.appendChild(result);
 
@@ -215,7 +217,7 @@ function user_birthday(event) {
 
     const description = document.createElement('p');
     description.textContent = painting.text;
-    art_display.appendChild(description);
+    art_description.appendChild(description);
 
     stop_sounds();
     painting.sound.play();
@@ -253,6 +255,7 @@ for (const sign of zodiac_signs) {
 
     button.addEventListener('click', function() {
         art_display.textContent = '';
+        art_description.textContent = '';
 
         stop_sounds();
         sign.sound.play();
@@ -264,7 +267,7 @@ for (const sign of zodiac_signs) {
 
         const description = document.createElement('p');
         description.textContent = sign.text;
-        art_display.appendChild(description);
+        art_description.appendChild(description);
     });
 
     sign_buttons.appendChild(button);
