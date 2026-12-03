@@ -166,14 +166,62 @@ const art_description = document.querySelector("#art_description");
 const help_button = document.querySelector("#help_button");
 const help_screen = document.querySelector("#help_screen");
 const close_help = document.querySelector("#close_help");
+const home_page = document.querySelector("#home_page");
+const next_help = document.querySelector("#next_help");
+const help_text = document.querySelector("#help_text");
 
 /* Help Button */
+/* Instruction Counter */
+let help_step = 1;
+
 help_button.addEventListener('click', function() {
+    help_step = 1;
     help_screen.classList.remove('hidden');
+
+    art_display.classList.add('hide');
+    art_description.classList.add('hide');
+    sign_buttons.classList.add('hide');
+    home_page.classList.remove('hide');
+help_text.textContent = 'Select your birth month and day, then press Submit.';
 });
 
 close_help.addEventListener('click', function() {
     help_screen.classList.add('hidden');
+
+    home_page.classList.remove('hide');
+    art_display.classList.remove('hide');
+    art_description.classList.remove('hide');
+    sign_buttons.classList.remove('hide');
+    sign_buttons.classList.remove('highlight');
+});
+
+next_help.addEventListener('click', function() {
+    help_step++;
+
+    if (help_step === 2) {
+        home_page.classList.add('hide');
+        art_display.classList.remove('hide');
+        art_description.classList.remove('hide');
+
+        help_text.textContent = 'Your painting and personality description will appear here.';
+
+    } else if (help_step === 3) {
+        art_display.classList.add('hide');
+        art_description.classList.add('hide');
+        sign_buttons.classList.remove('hide');
+        sign_buttons.classList.add('highlight');
+
+        help_text.textContent = 'Explore other paintings by clicking the buttons below.';
+    }
+     else if (help_step === 4) {
+    help_screen.classList.add('hidden');
+
+    home_page.classList.remove('hide');
+    art_display.classList.remove('hide');
+    art_description.classList.remove('hide');
+    sign_buttons.classList.remove('hide');
+    sign_buttons.classList.remove('highlight');
+    }
 });
 
 /* Turn month_input & day_input into value (event handler) */
