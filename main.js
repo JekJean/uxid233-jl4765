@@ -1,4 +1,4 @@
-/* Sign Creation Loop */
+/* Sound Creation Loop */
 const all_sounds = [];
 
 for (let i = 0; i < 13; i++) {
@@ -281,8 +281,6 @@ function valid_birthday(month, day) {
     return month >= 1 && month <= 12 &&
            day >= 1 && day <= days_in_month[month - 1];
 }
-/*     console.log(valid_birthday(2, 30));
-    console.log(valid_birthday(10, 25)); */
 
 /* All About Buttons */
 for (const sign of zodiac_signs) {
