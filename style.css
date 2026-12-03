@@ -60,6 +60,14 @@ h2 {
     z-index: 1;
 }
 
+#help_screen button {
+    font-size: 1rem;
+    padding: 0.5rem 1rem;
+    background-color: transparent;
+    border: 1px solid black;
+    cursor: pointer;
+}
+
 #art_display img {
     width: 100%;
     height: 70vh;
@@ -150,7 +158,7 @@ input {
 }
 
 .hide {
-    opacity: 0.2;
+    opacity: 0.15;
 }
 
 .hidden {
