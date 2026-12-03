@@ -189,7 +189,13 @@ function user_birthday(event) {
     event.preventDefault();
     const month = Number(month_input.value);
     const day = Number(day_input.value);
-    const painting = compare_birthday(month, day);
+
+    let painting;
+    if (valid_birthday(month, day)) {
+        painting = compare_birthday(month, day);
+    } else {
+        painting = invalid_birthday;
+    }
 
     /* Erase Previous Content*/
     art_display.textContent = '';
@@ -226,6 +232,16 @@ function compare_birthday(month, day) {
         }
     }
 }
+
+/* Check if Birthday is Valid or Invalid */
+function valid_birthday(month, day) {
+    const days_in_month = [31, 29, 31, 30, 31, 30, 31, 31, 30, 31, 30, 31];
+
+    return month >= 1 && month <= 12 &&
+           day >= 1 && day <= days_in_month[month - 1];
+}
+/*     console.log(valid_birthday(2, 30));
+    console.log(valid_birthday(10, 25)); */
 
 /* All About Buttons */
 for (const sign of zodiac_signs) {
