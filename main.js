@@ -262,6 +262,7 @@ function user_birthday(event) {
 /* Listens for submit button to be pressed (event listener) */
 submit_form.addEventListener('submit',user_birthday);
 
+/* lowercase for variables */
 /* Loop to match input date agaisnt start_month & start_day... */
 function compare_birthday(month, day) {
     for (const Birthdate of zodiac_signs) {
@@ -290,7 +291,7 @@ for (const sign of zodiac_signs) {
     button.addEventListener('click', function() {
         art_display.textContent = '';
         art_description.textContent = '';
-
+    console.log(sign.name);
         stop_sounds();
         sign.sound.play();
 
@@ -310,6 +311,7 @@ for (const sign of zodiac_signs) {
 
     sign_buttons.appendChild(button);
 }
+
 
 /* Painting Interaction Function */
 function play_sound(sign) {
