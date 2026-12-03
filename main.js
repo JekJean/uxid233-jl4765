@@ -189,6 +189,12 @@ function user_birthday(event) {
     const result = document.createElement('h1');
     result.textContent = painting.name;
     art_display.appendChild(result);
+
+    const img = document.createElement('img');
+    img.src = painting.image;
+    img.alt = painting.name;
+    art_display.appendChild(img);
+
     stop_sounds();
     painting.sound.play();
 }
