@@ -260,6 +260,10 @@ for (const sign of zodiac_signs) {
         stop_sounds();
         sign.sound.play();
 
+        const result = document.createElement('h2');
+            result.textContent = sign.name;
+            art_display.appendChild(result);
+
         const img = document.createElement('img');
             img.src = sign.image;
             img.alt = sign.name;
@@ -283,14 +287,3 @@ function play_img(sign) {
 function play_text(sign) {
     console.log(sign.text);
 }
-
-/* 
-function all_signs() {
-    for (const Birthdate of zodiac_signs) {
-        console.log(`Your birthdate is ${Birthdate.name}`)
-        const li = document.createElement('li');
-        li.textContent = `${Birthdate.name}`;
-        art_display.appendChild(li);
-    }
-}
-all_signs() */
