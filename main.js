@@ -29,6 +29,8 @@ const zodiac_signs = [
     },
     {
         name: 'The Swing',
+        artist: 'Jean-Honoré Fragonard',
+        year: 1767,
         start_month: 1,
         start_day: 20,
         end_month: 2,
@@ -40,6 +42,8 @@ const zodiac_signs = [
     },
     {
         name: 'Self-Portrait with Head Bowed',
+        artist: 'Egon Schiele',
+        year: 1912,
         start_month: 2,
         start_day: 19,
         end_month: 3,
@@ -51,6 +55,8 @@ const zodiac_signs = [
     },
     {
         name: 'Cold Sugar Lemonade',
+        artist: 'Misha Bart',
+        year: 2026,
         start_month: 3,
         start_day: 21,
         end_month: 4,
@@ -62,6 +68,8 @@ const zodiac_signs = [
     },
     {
         name: 'Circe Offering the Cup to Ulysses',
+        artist: 'John William Waterhouse',
+        year: 1891,
         start_month: 4,
         start_day: 20,
         end_month: 5,
@@ -73,6 +81,8 @@ const zodiac_signs = [
     },
     {
         name: 'Dogs Playing Poker',
+        artist: 'Cassius Marcellus Coolidge',
+        year: 1903,
         start_month: 5,
         start_day: 21,
         end_month: 6,
@@ -84,6 +94,8 @@ const zodiac_signs = [
     },
     {
         name: 'The Cyclops',
+        artist: 'Odilon Redon',
+        year: 1914,
         start_month: 6,
         start_day: 21,
         end_month: 7,
@@ -95,6 +107,8 @@ const zodiac_signs = [
     },
     {
         name: 'The Good Samaritan',
+        artist: 'Vincent Van Gogh',
+        year: 1890,
         start_month: 7,
         start_day: 23,
         end_month: 8,
@@ -106,6 +120,8 @@ const zodiac_signs = [
     },
     {
         name: 'El Jaleo',
+        artist: 'John Singer Sargent',
+        year: 1882,
         start_month: 8,
         start_day: 23,
         end_month: 9,
@@ -117,6 +133,8 @@ const zodiac_signs = [
     },
     {
         name: 'The Garden of Earthly Delights',
+        artist: 'Hieronymus Bosch',
+        year: 1510,
         start_month: 9,
         start_day: 23,
         end_month: 10,
@@ -128,6 +146,8 @@ const zodiac_signs = [
     },
     {
         name: 'L.H.O.O.Q.',
+        artist: 'Marcel Duchamp',
+        year: 1919,
         start_month: 10,
         start_day: 23,
         end_month: 11,
@@ -139,6 +159,8 @@ const zodiac_signs = [
     },
     {
         name: 'The Joy of Life',
+        artist: 'Henri Matisse',
+        year: 1905,
         start_month: 11,
         start_day: 22,
         end_month: 12,
@@ -152,6 +174,8 @@ const zodiac_signs = [
 ];
 const invalid_birthday = {
     name: 'Laughing Fool',
+    artist: 'Jacob Cornelisz van Oostsanen',
+    year: 1533,
     sound: all_sounds[12],
     image: 'painting/thi.webp',
     text: 'A grinning fool, eccentric and mischievous. You keep things interesting, but maybe think twice before making your next questionable decision.'
