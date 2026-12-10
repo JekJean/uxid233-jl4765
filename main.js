@@ -48,7 +48,7 @@ const zodiac_signs = [
         text: 'Youre always looking for something new to keep you entertained. You get bored easily, have a million thoughts running through your head, and rarely sit still for long. Its okay to slow down. Not everything needs to happen all at once.'
     },
     {
-        name: 'Untitled (Dance)',
+        name: 'Cold Sugar Lemonade',
         start_month: 3,
         start_day: 21,
         end_month: 4,
@@ -59,7 +59,7 @@ const zodiac_signs = [
         text: 'You know how to have a good time and dont take yourself too seriously. Youre spontaneous, lighthearted, and probably the reason your group chat never goes quiet. Keep your sense of humor, but remember when its time to be serious.'
     },
     {
-        name: 'The Birth of Venus',
+        name: 'Circe Offering the Cup to Ulysses',
         start_month: 4,
         start_day: 20,
         end_month: 5,
@@ -70,7 +70,7 @@ const zodiac_signs = [
         text: 'Youre confident, outspoken, and not afraid to stand out. You know what you want and arent particularly interested in following everyone elses lead. Confidence is great, but theres always something to learn from other perspectives.'
     },
     {
-        name: 'The Sleeping Gypsy',
+        name: 'Dogs Playing Poker',
         start_month: 5,
         start_day: 21,
         end_month: 6,
@@ -291,7 +291,6 @@ for (const sign of zodiac_signs) {
     button.addEventListener('click', function() {
         art_display.textContent = '';
         art_description.textContent = '';
-    console.log(sign.name);
         stop_sounds();
         sign.sound.play();
 
