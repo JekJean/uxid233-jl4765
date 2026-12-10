@@ -16,6 +16,8 @@ function stop_sounds() {
 const zodiac_signs = [
     {
         name: 'The Fallen Angel',
+        artist: 'Alexandre Cabanel',
+        year: 1847,
         start_month: 12,
         start_day: 22,
         end_month: 1,
@@ -244,7 +246,12 @@ function user_birthday(event) {
 /* Turn Results into elements */
     const result = document.createElement('h2');
     result.textContent = painting.name;
-    art_display.appendChild(result);
+    art_description.appendChild(result);
+
+    const credit = document.createElement('p')
+    credit.classList.add('credit');
+    credit.textContent = painting.artist + ' (' + painting.year + ')';
+    art_description.appendChild(credit);
 
     const img = document.createElement('img');
     img.src = painting.image;
@@ -296,7 +303,12 @@ for (const sign of zodiac_signs) {
 
         const result = document.createElement('h2');
             result.textContent = sign.name;
-            art_display.appendChild(result);
+            art_description.appendChild(result);
+
+        const credit = document.createElement('p')
+        credit.classList.add('credit');
+        credit.textContent = sign.artist + ' (' + sign.year + ')';
+        art_description.appendChild(credit);
 
         const img = document.createElement('img');
             img.src = sign.image;

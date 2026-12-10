@@ -147,6 +147,11 @@ input {
     color: black;
 }
 /* Right Art Description */
+.credit {
+    font-size: 1rem;
+    margin-top: 0.3rem;
+}
+
 #art_description {
     align-self: end;
     margin-bottom: 0;
@@ -154,6 +159,13 @@ input {
 
 #art_description p {
     margin-bottom: 0;
+}
+
+#art_description h2 {
+    font-size: 2rem;
+    text-align: left;
+    margin-bottom: 0;
+    line-height: 1.1;
 }
 
 .hide {
